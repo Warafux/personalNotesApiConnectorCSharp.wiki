@@ -1,1 +1,2 @@
 # [INSTALLATION](https://github.com/Warafux/personalNotesApiConnectorCSharp/wiki/personalNotesApiConnectorCSharp-wiki)
+# [USAGE](https://github.com/Warafux/personalNotesApiConnectorCSharp/wiki/personalNotesApiConnectorCSharp-wiki)
