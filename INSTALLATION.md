@@ -1,5 +1,3 @@
-Api connector for PersonalNotesApi
-
 # How to install the Api connector
 ## NuGet Package
 1. Open your NuGet package manager of your project (Right-Click on your project)
