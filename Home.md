@@ -1,1 +1,1 @@
-[INSTALLATION](xd)
+# [INSTALLATION](https://github.com/Warafux/personalNotesApiConnectorCSharp/wiki/personalNotesApiConnectorCSharp-wiki)
