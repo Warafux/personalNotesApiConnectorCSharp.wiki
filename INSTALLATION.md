@@ -4,4 +4,12 @@
 2. Search for **alexparedes.personalNotesApiConnectorCSharp**
 3. Install the latest version
 ## Via GitHub
-1. Download the last release of the ApiController
+With source code.
+1. Download the last release (source code) of the ApiController
+2. Extract the content.
+3. Add the project to your solution. (Right-click on your solution and "Add existant project")
+4. Select the .csproject of the folder you just extracted.
+5. Right-Click on your "References" of your main project.
+6. Click on "Add a reference".
+7. Check the box of personalNotesApiConnectorCSHarp project.
+8. Accept.
