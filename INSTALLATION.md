@@ -5,7 +5,7 @@
 3. Install the latest version
 ## Via GitHub
 With source code.
-1. Download the last release (source code) of the ApiController
+1. Download the [latest release](https://github.com/Warafux/personalNotesApiConnectorCSharp/releases/latest) (source code) of the ApiController
 2. Extract the content.
 3. Add the project to your solution. (Right-click on your solution and "Add existant project")
 4. Select the .csproject of the folder you just extracted.
