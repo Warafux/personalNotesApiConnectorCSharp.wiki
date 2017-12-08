@@ -4,10 +4,6 @@
 ``` CSharp
 personalNotesApiConnector apiConnector = new personalNotesApiConnector();
 ```
-### Login
-``` CSharp
-this.apiConnector.attemptLogin(**<username>**, **<password>**, this.callback_attemptLogin);
-```
 ### Create a callback function
 ``` CSharp
 private void callback_attemptLogin(bool successConnection, string response)
@@ -22,7 +18,7 @@ if(successConnection){
         }
 }
 ```
-### Call for the method getNotes of your ApiConnector
+### Login
 ``` CSharp
-
+this.apiConnector.attemptLogin(**<username>**, **<password>**, this.callback_attemptLogin);
 ```
